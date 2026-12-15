@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About — Free, Local Image Conversion | Save Image As</title>
+<meta name="description" content="Who runs Save Image As, how the browser-based converter works, what it deliberately does not do, and which open-source code it uses." />
+<link rel="canonical" href="https://2chil.github.io/Save-image-as/about.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#080b11" />
+<meta property="og:site_name" content="Save Image As" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="About — Free, Local Image Conversion | Save Image As" />
+<meta property="og:description" content="Who runs Save Image As, how the browser-based converter works, what it deliberately does not do, and which open-source code it uses." />
+<meta property="og:url" content="https://2chil.github.io/Save-image-as/about.html" />
+<meta property="og:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="About — Free, Local Image Conversion | Save Image As" />
+<meta name="twitter:description" content="Who runs Save Image As, how the browser-based converter works, what it deliberately does not do, and which open-source code it uses." />
+<meta name="twitter:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/style.css" />
+<!-- AdSense: after approval, add the loader once per page:
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "AboutPage",
+   "name": "About Save Image As",
+   "url": "https://2chil.github.io/Save-image-as/about.html",
+   "dateModified": "2026-12-16",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Save Image As",
+    "url": "https://2chil.github.io/Save-image-as/"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Save Image As — home">
+      <span class="brand-mark" aria-hidden="true">SIA</span>
+      <span class="brand-text">Save Image As<small>Local image converter</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">All tools</a>
+        <a href="webp-to-png.html">WebP to PNG</a>
+        <a href="avif-to-png.html">AVIF to PNG</a>
+        <a href="png-to-webp.html">PNG to WebP</a>
+        <a href="image-resizer.html">Resizer</a>
+        <a href="image-compressor.html">Compressor</a>
+        <a href="batch-image-converter.html">Batch</a>
+        <a href="about.html" class="is-active" aria-current="page">About</a>
+    </nav>
+  </div>
+</header>
+<div class="ext-bar">
+  <div class="wrap">
+    <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu.</p>
+    <a class="ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+  </div>
+</div>
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">About</span>
+      </nav>
+    <h1>About Save Image As</h1>
+    <p class="lede">A small, deliberately boring tool site: convert an image, get a file, close the tab. No account, no upload, no subscription.</p>
+    <div class="answer">
+      <h2>In one paragraph</h2>
+      <p>Save Image As is a set of 20 image converters that run entirely in your browser. No upload, no account, no watermark, no “3 free conversions”. It is supported by ads and by an optional Chrome extension that adds the same conversion to the right-click menu.</p>
+    </div>
+
+    <div class="prose">
+      <h2>Why it exists</h2>
+      <p>Two things happened at the same time. Websites moved almost completely to WebP and AVIF, and the tools that convert them moved behind upload forms, queues and paywalls. The result is a small, repeating annoyance: you have the image, you can see it, and the program next to you refuses to open it.</p>
+      <p>The conversion itself is trivial for a browser — it already contains decoders for every format in use and can write PNG, JPG and WebP natively. The only genuinely hard part is AVIF, and that is handled by shipping a real encoder instead of pretending. So the tool is small, fast and free to run, and there is no technical reason to make you upload a file or create an account.</p>
+
+      <h2>How it works</h2>
+      <ul>
+        <li><strong>Decode:</strong> the browser's built-in image decoder reads your file. Nothing is downloaded for PNG, JPG, WebP, AVIF, GIF, BMP, ICO or SVG.</li>
+        <li><strong>Draw:</strong> pixels go onto an HTML canvas at the size you asked for, with high-quality smoothing and proportional scaling. JPG output is composited onto white because JPEG has no transparency.</li>
+        <li><strong>Encode:</strong> PNG, JPG and WebP are written by the browser. AVIF is written by <a href="https://github.com/AOMediaCodec/libavif" rel="noopener nofollow">libavif</a> compiled to WebAssembly and running in a Web Worker, because browsers can display AVIF but cannot encode it from a canvas.</li>
+        <li><strong>Package:</strong> the ZIP download is assembled by about 150 lines of JavaScript in the page (CRC-32 and a deflate stream), not by a server.</li>
+      </ul>
+
+      <h2>What it deliberately does not do</h2>
+      <ul>
+        <li><strong>No uploads and no server-side processing.</strong> There is no backend to store or leak your files.</li>
+        <li><strong>No crawling or bulk scraping.</strong> This is a converter for images you already have, not a downloader for someone else's site.</li>
+        <li><strong>No HEIC or RAW.</strong> Browsers have no decoder for them, and shipping one would multiply the page weight for a feature most visitors do not need. Export from the Photos app as JPG first.</li>
+        <li><strong>No upscaling.</strong> Enlarging an image only invents pixels; the resizer respects that and stops at the original size.</li>
+        <li><strong>No watermarks, no sign-up, no conversion limits.</strong> Those are the things that made the alternatives annoying in the first place.</li>
+      </ul>
+
+      <h2>The Chrome extension</h2>
+      <p><em>Save Image As</em> (the same name as this site) puts the same conversion into the right-click menu: save an image directly as PNG, JPG, WebP or AVIF from any page, including sites that serve WebP to every browser. It uses the same local pipeline, requests the minimum permissions it needs, and has no analytics. The right-click menu needs host access to read an image from a site you are viewing, which is disclosed on installation and in the <a href="privacy.html">privacy policy</a>.</p>
+
+      <h2>Open source and credits</h2>
+      <ul>
+        <li>AVIF encoding: <a href="https://github.com/jamsinclair/jSquash" rel="noopener nofollow">jSquash</a>'s build of <a href="https://github.com/AOMediaCodec/libavif" rel="noopener nofollow">libavif</a> 1.0.1, compiled with Emscripten. Licensed under Apache-2.0; the licence text ships in <code>assets/vendor/avif/LICENSE</code>.</li>
+        <li>Everything else — interface, converter logic, ZIP writer — is plain HTML, CSS and JavaScript with no frameworks and no build step.</li>
+        <li>No external fonts, no CDN scripts, no tracking libraries. The whole page is served from one origin.</li>
+      </ul>
+
+      <h2>Corrections</h2>
+      <p>If a page here claims something inaccurate — a browser support figure, a compression ratio, a file limit — write to <a href="mailto:pook11196@gmail.com">pook11196@gmail.com</a>. The date at the bottom of this page shows when the copy was last reviewed: 2026-12-16. Being wrong quietly is worse than being corrected loudly.</p>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">SIA</span>
+          <span class="brand-text">Save Image As<small>Local image converter</small></span>
+        </a>
+        <p>Free image conversion that never uploads your files.</p>
+      </div>
+      <div>
+        <h3>Popular</h3>
+        <ul>
+          <li><a href="webp-to-png.html">WebP to PNG</a></li>
+          <li><a href="webp-to-jpg.html">WebP to JPG</a></li>
+          <li><a href="reddit-webp-to-png.html">Reddit WebP → PNG</a></li>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="png-to-webp.html">PNG to WebP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>More tools</h3>
+        <ul>
+          <li><a href="avif-to-png.html">AVIF to PNG</a></li>
+          <li><a href="svg-to-png.html">SVG to PNG</a></li>
+          <li><a href="batch-image-converter.html">Batch Converter</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="ico-to-png.html">ICO to PNG</a></li>
+          <li><a href="jpg-to-avif.html">JPG to AVIF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">All 20 converters</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">© <span data-year>2026</span> Save Image As. Images are processed on your device — this site has no upload endpoint.
+    Chrome and the Chrome Web Store are trademarks of Google LLC. AVIF encoding uses libavif compiled to WebAssembly (Apache-2.0);
+    see <a href="about.html">About</a> for details.</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

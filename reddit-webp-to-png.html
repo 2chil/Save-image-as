@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reddit WebP to PNG — Save Reddit Images as PNG</title>
+<meta name="description" content="Reddit saves images as .webp now. Convert them to PNG in one step, in your browser, with no upload — then use them anywhere." />
+<link rel="canonical" href="https://2chil.github.io/Save-image-as/reddit-webp-to-png.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#080b11" />
+<meta property="og:site_name" content="Save Image As" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Reddit WebP to PNG — Save Reddit Images as PNG" />
+<meta property="og:description" content="Reddit saves images as .webp now. Convert them to PNG in one step, in your browser, with no upload — then use them anywhere." />
+<meta property="og:url" content="https://2chil.github.io/Save-image-as/reddit-webp-to-png.html" />
+<meta property="og:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Reddit WebP to PNG — Save Reddit Images as PNG" />
+<meta name="twitter:description" content="Reddit saves images as .webp now. Convert them to PNG in one step, in your browser, with no upload — then use them anywhere." />
+<meta name="twitter:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/style.css" />
+<!-- AdSense: after approval, add the loader once per page:
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Reddit WebP to PNG Converter",
+   "url": "https://2chil.github.io/Save-image-as/reddit-webp-to-png.html",
+   "description": "Reddit saves images as .webp now. Convert them to PNG in one step, in your browser, with no upload — then use them anywhere.",
+   "applicationCategory": "MultimediaApplication",
+   "applicationSubCategory": "Image converter",
+   "operatingSystem": "Any device with a web browser",
+   "browserRequirements": "Requires JavaScript. Chrome, Edge, Firefox or Safari.",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Converts images locally in the browser",
+    "No upload, no account, no watermark",
+    "Batch conversion with ZIP download",
+    "Optional maximum-width resize"
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "name": "Save Image As",
+    "url": "https://2chil.github.io/Save-image-as/"
+   }
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to save a Reddit image as PNG",
+   "description": "Reddit saves images as .webp now. Convert them to PNG in one step, in your browser, with no upload — then use them anywhere.",
+   "totalTime": "PT1M",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Get the image onto this page",
+     "text": "Either right-click the image on Reddit → <em>Copy image</em> and press Ctrl+V here, or right-click → <em>Save image as…</em> and drop the downloaded .webp onto the box."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Leave the output on PNG",
+     "text": "PNG is lossless, so there is nothing to configure. Move Max width only if you also want a smaller version."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Download the PNG",
+     "text": "It lands in your downloads folder with the original name and a .png extension, ready for Discord, Photoshop, Word or a phone gallery."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Converting lots of them?",
+     "text": "Drop up to 100 saved WebP files and use Download all (.zip) to get the whole batch at once."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why are Reddit images WebP now?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reddit converts uploaded images and serves the smallest format the requesting browser accepts. Since every current browser accepts WebP, that is what you get, even if the original post was a JPG or PNG."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does converting to PNG lose quality?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No further loss: PNG is lossless, so you get exactly the pixels that were in the WebP. The compression Reddit applied when it created the WebP is already baked in and cannot be undone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the GIF or video still move?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A still image becomes a still PNG; animated GIFs give you their first frame, and Reddit videos are separate files that need a video tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this safe to use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The file never leaves your device: there is no upload endpoint, no account and no tracking script in the converter. You can confirm it in your browser's network panel."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on a phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, in mobile Chrome, Safari and Firefox. Long-press the image to copy or save it, then paste it into this page."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://2chil.github.io/Save-image-as/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Reddit WebP → PNG",
+     "item": "https://2chil.github.io/Save-image-as/reddit-webp-to-png.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#converter">Skip to the main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Save Image As — home">
+      <span class="brand-mark" aria-hidden="true">SIA</span>
+      <span class="brand-text">Save Image As<small>Local image converter</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">All tools</a>
+        <a href="webp-to-png.html">WebP to PNG</a>
+        <a href="avif-to-png.html">AVIF to PNG</a>
+        <a href="png-to-webp.html">PNG to WebP</a>
+        <a href="image-resizer.html">Resizer</a>
+        <a href="image-compressor.html">Compressor</a>
+        <a href="batch-image-converter.html">Batch</a>
+        <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<div class="ext-bar">
+  <div class="wrap">
+    <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu.</p>
+    <a class="ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+  </div>
+</div>
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">Reddit WebP → PNG</span>
+      </nav>
+    <section class="hero">
+      <h1>Reddit WebP to PNG Converter</h1>
+      <p class="lede">Right-click → save gives you a .webp that half your apps refuse to open. Drop it here and get a clean PNG back in a second.</p>
+      <ul class="badges">
+        <li>No upload — runs in your browser</li>
+        <li>Free, no account</li>
+        <li>Batch + ZIP</li>
+        <li class="is-neutral">Works offline</li>
+      </ul>
+      <div class="ad-slot" data-ad-slot="top">
+        <!-- AdSense — top slot. After approval replace this comment with the ad unit code:
+             <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                  data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+             and load the AdSense script once in <head>. -->
+      </div>
+      <div class="converter" id="converter" data-default-format="png" data-default-quality="100" data-default-width="0">
+      <div class="dropzone" data-dropzone role="button" tabindex="0" aria-label="Choose images or drop them here">
+        <span class="dz-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span>
+        <span class="dz-title">Drop Reddit WebP files here, or click to browse</span>
+        <span class="dz-sub">Paste the copied image with Ctrl/⌘+V, or drop the saved .webp file.</span>
+        <span class="dz-hint">Up to 100 files · paste with Ctrl/⌘+V · optional ZIP download</span>
+        <input class="visually-hidden" type="file" accept="image/*,.svg,.ico,.bmp,.avif,.webp" multiple data-file-input />
+      </div>
+      <div class="controls">
+        <div class="ctrl ctrl--format">
+          <div class="ctrl-label"><span>Output format</span><b data-count>0 files</b></div>
+          <div class="segmented" role="group" aria-label="Output format">
+            <button type="button" data-format="png" aria-pressed="true">PNG</button>
+            <button type="button" data-format="jpg" aria-pressed="false">JPG</button>
+            <button type="button" data-format="webp" aria-pressed="false">WebP</button>
+            <button type="button" data-format="avif" aria-pressed="false">AVIF</button>
+          </div>
+        </div>
+        <div class="ctrl" data-quality-ctrl>
+          <label class="ctrl-label" for="quality-png">Quality <b data-quality-value>lossless</b></label>
+          <input id="quality-png" type="range" min="10" max="100" step="1" value="100" data-quality disabled />
+          <p class="ctrl-note">JPG, WebP and AVIF only — PNG is lossless.</p>
+        </div>
+        <div class="ctrl">
+          <label class="ctrl-label" for="maxwidth-png">Max width <b data-width-value>Original</b></label>
+          <input id="maxwidth-png" type="range" min="0" max="4096" step="32" value="0" data-width />
+          <p class="ctrl-note">Proportional. Photos are never enlarged; SVG and ICO render at the width you set.</p>
+        </div>
+      </div>
+      <div class="notice" data-notice role="status"></div>
+      <div class="toolbar">
+        <p class="summary" data-summary>No files yet — drop an image above to start.</p>
+        <div class="toolbar-actions">
+          <button class="btn btn--primary" type="button" data-download-all disabled>Download all (.zip)</button>
+          <button class="btn btn--ghost" type="button" data-clear disabled>Clear</button>
+        </div>
+      </div>
+      <ul class="queue" data-queue></ul>
+      <p class="status" data-status role="status" aria-live="polite"></p>
+      <noscript><p class="notice is-on">This converter runs entirely in your browser, so it needs JavaScript. Nothing is uploaded — enabling JavaScript is the only requirement.</p></noscript>
+    </div>
+    </section>
+
+    <div class="answer">
+      <h2>Quick answer</h2>
+      <p>Reddit serves images as WebP, so “Save image as…” produces a .webp file even when the post looks like a normal picture. Drop that file here and it becomes a PNG in your browser — transparency kept, nothing uploaded.</p><p>Fastest route: right-click the image on Reddit, choose Copy image, then press Ctrl+V (⌘+V) on this page. No file is saved in between.</p>
+    </div>
+
+    <div class="prose">
+      <p>If you have ever downloaded an image from Reddit and found that Discord, Photoshop, a forum upload form or your phone's gallery would not open it, the file was almost certainly WebP. Reddit converts uploads server-side and serves the WebP version to browsers that advertise support — which is all of them, since 2020.</p>
+      <p>There is nothing wrong with the image; the container is just newer than the app you are feeding it to. PNG fixes that in one step, keeps the exact pixels and any transparency, and needs no account, no re-upload and no waiting in a queue.</p>
+
+      <h2>How to save a Reddit image as PNG</h2>
+      <ol class="steps">
+      <li><b>Get the image onto this page</b><span>Either right-click the image on Reddit → <em>Copy image</em> and press Ctrl+V here, or right-click → <em>Save image as…</em> and drop the downloaded .webp onto the box.</span></li>
+      <li><b>Leave the output on PNG</b><span>PNG is lossless, so there is nothing to configure. Move Max width only if you also want a smaller version.</span></li>
+      <li><b>Download the PNG</b><span>It lands in your downloads folder with the original name and a .png extension, ready for Discord, Photoshop, Word or a phone gallery.</span></li>
+      <li><b>Converting lots of them?</b><span>Drop up to 100 saved WebP files and use Download all (.zip) to get the whole batch at once.</span></li>
+    </ol>
+
+      <h2>Why the Reddit download is a .webp</h2>
+      <div class="table-wrap">
+      <table>
+        <caption>What actually happens when you save an image from Reddit.</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col">What happens</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">You upload a JPG/PNG to Reddit</th><td>Reddit re-encodes it for delivery</td><td>Stored in several sizes and formats</td></tr>
+        <tr><th scope="row">Your browser requests the image</th><td>It says it supports WebP in the Accept header</td><td>Reddit returns the WebP version</td></tr>
+        <tr><th scope="row">You save the file</th><td>The browser keeps the served format</td><td><code>something.webp</code> on disk</td></tr>
+        <tr><th scope="row">You open it elsewhere</th><td>The app may have no WebP decoder</td><td>Blank preview or “unsupported format”</td></tr>
+        <tr><th scope="row">You convert it here</th><td>Canvas decodes and re-encodes as PNG</td><td>A PNG that opens anywhere</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+      <h2>The shortcut most people miss</h2>
+      <p>Copy-and-paste skips the download folder entirely: right-click the Reddit image, <em>Copy image</em>, switch to this tab and press Ctrl+V. The clipboard hands over the decoded image, this page converts it to PNG and you download the result. It also works on mobile — long-press the image, copy it, then paste into the page in a browser that supports clipboard images.</p><h2>If you browse Reddit in a browser all day</h2>
+      <p>The manual route (save, switch tab, drop, download) is two steps too many when you do it five times a day. The free Chrome extension for this site puts PNG, JPG, WebP and AVIF straight into the right-click menu, so a Reddit image becomes a PNG in one click without leaving the page. It uses the same local conversion — nothing is uploaded there either.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+      <details>
+        <summary>Why are Reddit images WebP now?</summary>
+        <div class="faq-a"><p>Reddit converts uploaded images and serves the smallest format the requesting browser accepts. Since every current browser accepts WebP, that is what you get, even if the original post was a JPG or PNG.</p></div>
+      </details>
+      <details>
+        <summary>Does converting to PNG lose quality?</summary>
+        <div class="faq-a"><p>No further loss: PNG is lossless, so you get exactly the pixels that were in the WebP. The compression Reddit applied when it created the WebP is already baked in and cannot be undone.</p></div>
+      </details>
+      <details>
+        <summary>Will the GIF or video still move?</summary>
+        <div class="faq-a"><p>No. A still image becomes a still PNG; animated GIFs give you their first frame, and Reddit videos are separate files that need a video tool.</p></div>
+      </details>
+      <details>
+        <summary>Is this safe to use?</summary>
+        <div class="faq-a"><p>Yes. The file never leaves your device: there is no upload endpoint, no account and no tracking script in the converter. You can confirm it in your browser's network panel.</p></div>
+      </details>
+      <details>
+        <summary>Does it work on a phone?</summary>
+        <div class="faq-a"><p>Yes, in mobile Chrome, Safari and Firefox. Long-press the image to copy or save it, then paste it into this page.</p></div>
+      </details>
+      </div>
+    </div>
+
+    <div class="ad-slot" data-ad-slot="after-tools">
+      <!-- AdSense — after-the-tools slot (shown once a download button has been used). Replace with your ad unit. -->
+    </div>
+
+    <section>
+      <div class="section-head">
+        <h2>Related converters</h2>
+        <a href="index.html">All 20 tools →</a>
+      </div>
+      <ul class="card-grid">
+        <li><a class="tool-card" href="webp-to-png.html">
+          <span class="pair" aria-hidden="true">W→P</span>
+          <span><span class="tc-title">WebP to PNG</span><span class="tc-sub">Standard PNG from any WebP, transparency kept.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="webp-to-jpg.html">
+          <span class="pair" aria-hidden="true">W→J</span>
+          <span><span class="tc-title">WebP to JPG</span><span class="tc-sub">Small JPG for email, printing and upload forms.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="batch-image-converter.html">
+          <span class="pair" aria-hidden="true">×N</span>
+          <span><span class="tc-title">Batch Converter</span><span class="tc-sub">Up to 100 files, one ZIP, no upload.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="image-compressor.html">
+          <span class="pair" aria-hidden="true">⇩</span>
+          <span><span class="tc-title">Image Compressor</span><span class="tc-sub">Live size readout while you tune quality.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="png-to-jpg.html">
+          <span class="pair" aria-hidden="true">P→J</span>
+          <span><span class="tc-title">PNG to JPG</span><span class="tc-sub">Get a screenshot under an upload limit.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="avif-to-png.html">
+          <span class="pair" aria-hidden="true">A→P</span>
+          <span><span class="tc-title">AVIF to PNG</span><span class="tc-sub">Open AVIF files in any editor.</span></span>
+        </a></li>
+      </ul>
+    </section>
+
+    <section class="ext-block">
+      <div class="ext-copy">
+        <h2>Save images without opening a tab</h2>
+        <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu. Same local conversion, one click, works on Reddit, Discord, Pinterest and anywhere else that serves WebP.</p>
+      </div>
+      <a class="btn btn--primary ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">SIA</span>
+          <span class="brand-text">Save Image As<small>Local image converter</small></span>
+        </a>
+        <p>Free image conversion that never uploads your files.</p>
+      </div>
+      <div>
+        <h3>Popular</h3>
+        <ul>
+          <li><a href="webp-to-png.html">WebP to PNG</a></li>
+          <li><a href="webp-to-jpg.html">WebP to JPG</a></li>
+          <li><a href="reddit-webp-to-png.html">Reddit WebP → PNG</a></li>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="png-to-webp.html">PNG to WebP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>More tools</h3>
+        <ul>
+          <li><a href="avif-to-png.html">AVIF to PNG</a></li>
+          <li><a href="svg-to-png.html">SVG to PNG</a></li>
+          <li><a href="batch-image-converter.html">Batch Converter</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="ico-to-png.html">ICO to PNG</a></li>
+          <li><a href="jpg-to-avif.html">JPG to AVIF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">All 20 converters</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">© <span data-year>2026</span> Save Image As. Images are processed on your device — this site has no upload endpoint.
+    Chrome and the Chrome Web Store are trademarks of Google LLC. AVIF encoding uses libavif compiled to WebAssembly (Apache-2.0);
+    see <a href="about.html">About</a> for details.</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

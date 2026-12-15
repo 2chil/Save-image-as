@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PNG to JPG Converter — Free, Local, Quality Slider</title>
+<meta name="description" content="Convert PNG to JPG in your browser with a quality slider. Transparent areas become white, files shrink dramatically, no upload." />
+<link rel="canonical" href="https://2chil.github.io/Save-image-as/png-to-jpg.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#080b11" />
+<meta property="og:site_name" content="Save Image As" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="PNG to JPG Converter — Free, Local, Quality Slider" />
+<meta property="og:description" content="Convert PNG to JPG in your browser with a quality slider. Transparent areas become white, files shrink dramatically, no upload." />
+<meta property="og:url" content="https://2chil.github.io/Save-image-as/png-to-jpg.html" />
+<meta property="og:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="PNG to JPG Converter — Free, Local, Quality Slider" />
+<meta name="twitter:description" content="Convert PNG to JPG in your browser with a quality slider. Transparent areas become white, files shrink dramatically, no upload." />
+<meta name="twitter:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/style.css" />
+<!-- AdSense: after approval, add the loader once per page:
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "PNG to JPG Converter",
+   "url": "https://2chil.github.io/Save-image-as/png-to-jpg.html",
+   "description": "Convert PNG to JPG in your browser with a quality slider. Transparent areas become white, files shrink dramatically, no upload.",
+   "applicationCategory": "MultimediaApplication",
+   "applicationSubCategory": "Image converter",
+   "operatingSystem": "Any device with a web browser",
+   "browserRequirements": "Requires JavaScript. Chrome, Edge, Firefox or Safari.",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Converts images locally in the browser",
+    "No upload, no account, no watermark",
+    "Batch conversion with ZIP download",
+    "Optional maximum-width resize"
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "name": "Save Image As",
+    "url": "https://2chil.github.io/Save-image-as/"
+   }
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to convert PNG to JPG",
+   "description": "Convert PNG to JPG in your browser with a quality slider. Transparent areas become white, files shrink dramatically, no upload.",
+   "totalTime": "PT1M",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Add PNG files",
+     "text": "Drag, click to browse, or paste a screenshot directly from the clipboard."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Choose the quality",
+     "text": "92% for screenshots and documents, 85% for photos, 75–80% only when you need a very small attachment."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Know what happens to transparency",
+     "text": "Transparent pixels are composited onto white. If you need a different background colour, add it in an editor first or convert to WebP, which keeps alpha."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Download",
+     "text": "Per file, or the whole batch as a ZIP file."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why is there a white box where my transparent background was?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JPEG has no alpha channel, so transparency has to be replaced with a solid colour; white is the standard choice and what every other converter does. Use WebP output if you need transparency with a small file."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will text in my screenshot stay readable?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At 90–95% yes, practically unchanged. Around 60–70% you can see ringing around letters. For text-heavy images, WebP at 85% looks better at a similar size."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I convert several PNGs at once?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, up to 100 files per batch. All files use the same quality and width settings, and the ZIP button downloads the finished JPGs together."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does this work offline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Once the page has loaded, conversion is done entirely in your browser — no network connection is needed and no image data is transmitted."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a watermark?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No watermark, no login, no daily limit. The site is free and supported by ads."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://2chil.github.io/Save-image-as/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PNG to JPG",
+     "item": "https://2chil.github.io/Save-image-as/png-to-jpg.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#converter">Skip to the main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Save Image As — home">
+      <span class="brand-mark" aria-hidden="true">SIA</span>
+      <span class="brand-text">Save Image As<small>Local image converter</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">All tools</a>
+        <a href="webp-to-png.html">WebP to PNG</a>
+        <a href="avif-to-png.html">AVIF to PNG</a>
+        <a href="png-to-webp.html">PNG to WebP</a>
+        <a href="image-resizer.html">Resizer</a>
+        <a href="image-compressor.html">Compressor</a>
+        <a href="batch-image-converter.html">Batch</a>
+        <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<div class="ext-bar">
+  <div class="wrap">
+    <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu.</p>
+    <a class="ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+  </div>
+</div>
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">PNG to JPG</span>
+      </nav>
+    <section class="hero">
+      <h1>PNG to JPG Converter</h1>
+      <p class="lede">Turn a heavy PNG screenshot or graphic into a small JPG for email, upload forms or a slide deck. Local conversion, your quality setting.</p>
+      <ul class="badges">
+        <li>No upload — runs in your browser</li>
+        <li>Free, no account</li>
+        <li>Batch + ZIP</li>
+        <li class="is-neutral">Works offline</li>
+      </ul>
+      <div class="ad-slot" data-ad-slot="top">
+        <!-- AdSense — top slot. After approval replace this comment with the ad unit code:
+             <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                  data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+             and load the AdSense script once in <head>. -->
+      </div>
+      <div class="converter" id="converter" data-default-format="jpg" data-default-quality="92" data-default-width="0">
+      <div class="dropzone" data-dropzone role="button" tabindex="0" aria-label="Choose images or drop them here">
+        <span class="dz-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span>
+        <span class="dz-title">Drop PNG files here, or click to browse</span>
+        <span class="dz-sub">Drop PNG files — transparency will be filled with white</span>
+        <span class="dz-hint">Up to 100 files · paste with Ctrl/⌘+V · optional ZIP download</span>
+        <input class="visually-hidden" type="file" accept="image/*,.svg,.ico,.bmp,.avif,.webp" multiple data-file-input />
+      </div>
+      <div class="controls">
+        <div class="ctrl ctrl--format">
+          <div class="ctrl-label"><span>Output format</span><b data-count>0 files</b></div>
+          <div class="segmented" role="group" aria-label="Output format">
+            <button type="button" data-format="png" aria-pressed="false">PNG</button>
+            <button type="button" data-format="jpg" aria-pressed="true">JPG</button>
+            <button type="button" data-format="webp" aria-pressed="false">WebP</button>
+            <button type="button" data-format="avif" aria-pressed="false">AVIF</button>
+          </div>
+        </div>
+        <div class="ctrl" data-quality-ctrl>
+          <label class="ctrl-label" for="quality-jpg">Quality <b data-quality-value>92%</b></label>
+          <input id="quality-jpg" type="range" min="10" max="100" step="1" value="92" data-quality />
+          <p class="ctrl-note">JPG, WebP and AVIF only — PNG is lossless.</p>
+        </div>
+        <div class="ctrl">
+          <label class="ctrl-label" for="maxwidth-jpg">Max width <b data-width-value>Original</b></label>
+          <input id="maxwidth-jpg" type="range" min="0" max="4096" step="32" value="0" data-width />
+          <p class="ctrl-note">Proportional. Photos are never enlarged; SVG and ICO render at the width you set.</p>
+        </div>
+      </div>
+      <div class="notice" data-notice role="status"></div>
+      <div class="toolbar">
+        <p class="summary" data-summary>No files yet — drop an image above to start.</p>
+        <div class="toolbar-actions">
+          <button class="btn btn--primary" type="button" data-download-all disabled>Download all (.zip)</button>
+          <button class="btn btn--ghost" type="button" data-clear disabled>Clear</button>
+        </div>
+      </div>
+      <ul class="queue" data-queue></ul>
+      <p class="status" data-status role="status" aria-live="polite"></p>
+      <noscript><p class="notice is-on">This converter runs entirely in your browser, so it needs JavaScript. Nothing is uploaded — enabling JavaScript is the only requirement.</p></noscript>
+    </div>
+    </section>
+
+    <div class="answer">
+      <h2>Quick answer</h2>
+      <p>Your PNG is drawn on a canvas over a white background and encoded as JPEG at the quality you choose (92% by default). Files usually shrink by 70–90%, which is why this is the standard way to get a screenshot under an upload limit.</p><p>The trade-off is real: transparency is flattened to white, and sharp text or flat colour areas pick up faint JPEG artefacts at low quality. Keep the slider at 90%+ for anything with text.</p>
+    </div>
+
+    <div class="prose">
+      <p>PNG is lossless, which is why screenshots and graphics saved from design tools are PNGs — and why they are so large. A 2400-pixel screenshot easily reaches 1.5 MB, well past the 500 KB or 1 MB limits that application forms, forums and email servers often impose.</p>
+      <p>JPEG handles that by discarding information the eye is unlikely to notice, mostly in high-frequency detail. For photographs the result is excellent. For screenshots, charts and text, JPEG is a compromise: at 90% and above it is fine, at 60% the edges of letters start to look furry. If the image is mostly text, converting to WebP instead keeps it sharp at a smaller size.</p>
+
+      <h2>How to convert PNG to JPG</h2>
+      <ol class="steps">
+      <li><b>Add PNG files</b><span>Drag, click to browse, or paste a screenshot directly from the clipboard.</span></li>
+      <li><b>Choose the quality</b><span>92% for screenshots and documents, 85% for photos, 75–80% only when you need a very small attachment.</span></li>
+      <li><b>Know what happens to transparency</b><span>Transparent pixels are composited onto white. If you need a different background colour, add it in an editor first or convert to WebP, which keeps alpha.</span></li>
+      <li><b>Download</b><span>Per file, or the whole batch as a ZIP file.</span></li>
+    </ol>
+
+      <h2>PNG vs JPG</h2>
+      <div class="table-wrap">
+      <table>
+        <caption>Lossless size against lossy compression.</caption>
+        <thead><tr><th scope="col"></th><th scope="col">PNG</th><th scope="col">JPG</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Compression</th><td>Lossless</td><td>Lossy</td></tr>
+        <tr><th scope="row">Transparency</th><td>Yes</td><td>No (white fill here)</td></tr>
+        <tr><th scope="row">Typical size</th><td>3–10× larger for photos</td><td>Small</td></tr>
+        <tr><th scope="row">Text and line art</th><td>Perfectly sharp</td><td>Faint halos at low quality</td></tr>
+        <tr><th scope="row">Best for</th><td>Screenshots, logos, UI, print source</td><td>Photos, email, upload limits</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+      <h2>The upload limit trick</h2>
+      <p>Most “file too large” rejections are solved by one pass at 85% quality, not by cropping. If the file is still too big, reduce the Max width to 1920 or 1600 px — a 3000-pixel-wide screenshot rarely needs to stay that wide in a document. Doing both usually brings a 3 MB PNG down to 200–400 KB.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+      <details>
+        <summary>Why is there a white box where my transparent background was?</summary>
+        <div class="faq-a"><p>JPEG has no alpha channel, so transparency has to be replaced with a solid colour; white is the standard choice and what every other converter does. Use WebP output if you need transparency with a small file.</p></div>
+      </details>
+      <details>
+        <summary>Will text in my screenshot stay readable?</summary>
+        <div class="faq-a"><p>At 90–95% yes, practically unchanged. Around 60–70% you can see ringing around letters. For text-heavy images, WebP at 85% looks better at a similar size.</p></div>
+      </details>
+      <details>
+        <summary>Can I convert several PNGs at once?</summary>
+        <div class="faq-a"><p>Yes, up to 100 files per batch. All files use the same quality and width settings, and the ZIP button downloads the finished JPGs together.</p></div>
+      </details>
+      <details>
+        <summary>Does this work offline?</summary>
+        <div class="faq-a"><p>Yes. Once the page has loaded, conversion is done entirely in your browser — no network connection is needed and no image data is transmitted.</p></div>
+      </details>
+      <details>
+        <summary>Is there a watermark?</summary>
+        <div class="faq-a"><p>No watermark, no login, no daily limit. The site is free and supported by ads.</p></div>
+      </details>
+      </div>
+    </div>
+
+    <div class="ad-slot" data-ad-slot="after-tools">
+      <!-- AdSense — after-the-tools slot (shown once a download button has been used). Replace with your ad unit. -->
+    </div>
+
+    <section>
+      <div class="section-head">
+        <h2>Related converters</h2>
+        <a href="index.html">All 20 tools →</a>
+      </div>
+      <ul class="card-grid">
+        <li><a class="tool-card" href="png-to-webp.html">
+          <span class="pair" aria-hidden="true">P→W</span>
+          <span><span class="tc-title">PNG to WebP</span><span class="tc-sub">25–35% smaller than PNG at the same quality.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="jpg-to-png.html">
+          <span class="pair" aria-hidden="true">J→P</span>
+          <span><span class="tc-title">JPG to PNG</span><span class="tc-sub">A lossless working copy of a JPG.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="png-to-avif.html">
+          <span class="pair" aria-hidden="true">P→A</span>
+          <span><span class="tc-title">PNG to AVIF</span><span class="tc-sub">The biggest size win available.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="image-compressor.html">
+          <span class="pair" aria-hidden="true">⇩</span>
+          <span><span class="tc-title">Image Compressor</span><span class="tc-sub">Live size readout while you tune quality.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="image-resizer.html">
+          <span class="pair" aria-hidden="true">⇔</span>
+          <span><span class="tc-title">Image Resizer</span><span class="tc-sub">Cap the width, keep the aspect ratio.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="jpg-to-webp.html">
+          <span class="pair" aria-hidden="true">J→W</span>
+          <span><span class="tc-title">JPG to WebP</span><span class="tc-sub">Shrink photos for the web without visible loss.</span></span>
+        </a></li>
+      </ul>
+    </section>
+
+    <section class="ext-block">
+      <div class="ext-copy">
+        <h2>Save images without opening a tab</h2>
+        <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu. Same local conversion, one click, works on Reddit, Discord, Pinterest and anywhere else that serves WebP.</p>
+      </div>
+      <a class="btn btn--primary ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">SIA</span>
+          <span class="brand-text">Save Image As<small>Local image converter</small></span>
+        </a>
+        <p>Free image conversion that never uploads your files.</p>
+      </div>
+      <div>
+        <h3>Popular</h3>
+        <ul>
+          <li><a href="webp-to-png.html">WebP to PNG</a></li>
+          <li><a href="webp-to-jpg.html">WebP to JPG</a></li>
+          <li><a href="reddit-webp-to-png.html">Reddit WebP → PNG</a></li>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="png-to-webp.html">PNG to WebP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>More tools</h3>
+        <ul>
+          <li><a href="avif-to-png.html">AVIF to PNG</a></li>
+          <li><a href="svg-to-png.html">SVG to PNG</a></li>
+          <li><a href="batch-image-converter.html">Batch Converter</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="ico-to-png.html">ICO to PNG</a></li>
+          <li><a href="jpg-to-avif.html">JPG to AVIF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">All 20 converters</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">© <span data-year>2026</span> Save Image As. Images are processed on your device — this site has no upload endpoint.
+    Chrome and the Chrome Web Store are trademarks of Google LLC. AVIF encoding uses libavif compiled to WebAssembly (Apache-2.0);
+    see <a href="about.html">About</a> for details.</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

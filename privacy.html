@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — No Uploads, No Accounts | Save Image As</title>
+<meta name="description" content="How Save Image As handles your data: images are processed locally and never uploaded. Details for the website, the Chrome extension and advertising." />
+<link rel="canonical" href="https://2chil.github.io/Save-image-as/privacy.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#080b11" />
+<meta property="og:site_name" content="Save Image As" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Privacy Policy — No Uploads, No Accounts | Save Image As" />
+<meta property="og:description" content="How Save Image As handles your data: images are processed locally and never uploaded. Details for the website, the Chrome extension and advertising." />
+<meta property="og:url" content="https://2chil.github.io/Save-image-as/privacy.html" />
+<meta property="og:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Privacy Policy — No Uploads, No Accounts | Save Image As" />
+<meta name="twitter:description" content="How Save Image As handles your data: images are processed locally and never uploaded. Details for the website, the Chrome extension and advertising." />
+<meta name="twitter:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/style.css" />
+<!-- AdSense: after approval, add the loader once per page:
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "name": "Privacy Policy",
+   "url": "https://2chil.github.io/Save-image-as/privacy.html",
+   "dateModified": "2026-12-16",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Save Image As",
+    "url": "https://2chil.github.io/Save-image-as/"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Save Image As — home">
+      <span class="brand-mark" aria-hidden="true">SIA</span>
+      <span class="brand-text">Save Image As<small>Local image converter</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">All tools</a>
+        <a href="webp-to-png.html">WebP to PNG</a>
+        <a href="avif-to-png.html">AVIF to PNG</a>
+        <a href="png-to-webp.html">PNG to WebP</a>
+        <a href="image-resizer.html">Resizer</a>
+        <a href="image-compressor.html">Compressor</a>
+        <a href="batch-image-converter.html">Batch</a>
+        <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<div class="ext-bar">
+  <div class="wrap">
+    <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu.</p>
+    <a class="ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+  </div>
+</div>
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">Privacy</span>
+      </nav>
+    <h1>Privacy Policy</h1>
+    <p class="lede">Short version: your images are converted inside your browser and are never uploaded, stored or seen by us. Last updated 2026-12-16.</p>
+    <div class="answer">
+      <h2>Summary</h2>
+      <p>Images you convert with this site are processed inside your browser and are never uploaded, stored or transmitted to us. We have no accounts, no analytics on the tool pages, and no way to see what you convert. This policy covers both the website and the <em>Save Image As</em> Chrome extension.</p>
+    </div>
+
+    <div class="prose">
+      <h2>1. Who we are</h2>
+      <p>Save Image As is an independent, ad-supported tool site. For any privacy question or request, write to <a href="mailto:pook11196@gmail.com">pook11196@gmail.com</a>. This policy was last updated on 2026-12-16.</p>
+
+      <h2>2. Images you convert on the website</h2>
+      <p>Conversion happens entirely in your browser. When you drop a file on a page, JavaScript reads it locally, decodes it with the browser's own image decoder, draws it on a canvas and encodes the result back into a file in memory. You then download that file yourself.</p>
+      <ul>
+        <li>There is no upload endpoint on this site. No image, thumbnail, filename or metadata is sent to a server — ours or anyone else's.</li>
+        <li>We do not keep copies. When you close or reload the tab, everything is gone, because it only ever existed in the page's memory.</li>
+        <li>Processing leaves no cookies and no entries in your browser's local storage.</li>
+        <li>The one file that may be downloaded for a conversion is the AVIF encoder (<code>avif_enc.wasm</code>, about 3.4 MB), served by this site when you first convert to AVIF. It contains no information about your images.</li>
+        <li>You can verify all of this: open your browser's developer tools, switch to the Network panel and convert an image. You will not see an upload request.</li>
+      </ul>
+
+      <h2>3. The Save Image As Chrome extension</h2>
+      <p>Our Chrome extension, <em>Save Image As</em>, uses the same local pipeline as this website, called from the right-click menu. Its manifest asks for the following permissions, and nothing beyond them:</p>
+      <ul>
+        <li><strong>contextMenus</strong> — to add the <em>Save image as ▸ PNG / JPG / WebP / AVIF</em> menu to the right-click menu.</li>
+        <li><strong>downloads</strong> — to write the converted file into your Downloads folder.</li>
+        <li><strong>offscreen</strong> — a Chrome service worker has no canvas, so a hidden offscreen document draws and encodes the image on your machine.</li>
+        <li><strong>storage</strong> — to remember your format, quality and size settings. If Chrome Sync is enabled in your browser, Chrome may sync those settings between your own devices.</li>
+        <li><strong>activeTab and scripting</strong> — only when you open the popup, to list the images already visible on the page you are looking at.</li>
+        <li><strong>notifications</strong> — to tell you when a batch has finished, or why one file failed.</li>
+        <li><strong>Access to web pages (<code>&lt;all_urls&gt;</code>)</strong> — an image hosted on another site can only be fetched with that site's permission. It is used only to read the image you explicitly asked to convert, at the moment you ask.</li>
+      </ul>
+      <p><strong>What it never does:</strong> no analytics, telemetry or crash reporting; no remote code; no browsing history; no reading of page text, form fields, passwords or cookies beyond the image request itself; no advertising identifiers; and no upload of your images or their metadata.</p>
+      <ul>
+        <li><strong>Paid features:</strong> if you buy the optional Pro licence, the licence key is sent to our payment provider (Gumroad) to verify the purchase, and the result is cached on your device for a week. Only the key and the activation count leave the device — never an image.</li>
+        <li><strong>Removing it:</strong> uninstalling the extension deletes its local settings with the extension's own data.</li>
+      </ul>
+
+      <h2>4. What we do not collect</h2>
+      <ul>
+        <li>No accounts, names, email addresses or passwords — the site has no sign-up.</li>
+        <li>No file contents, filenames or image metadata.</li>
+        <li>No analytics or tracking pixels on the converter pages, and no selling or sharing of personal information for cross-site advertising.</li>
+        <li>No fingerprinting: we do not combine device details into an identifier.</li>
+      </ul>
+
+      <h2>5. Cookies</h2>
+      <p>The converter itself sets no cookies. Any cookies you encounter on this site come from the advertising described in the next section, and you can control them through your browser settings or Google's own tools.</p>
+
+      <h2>6. Advertising</h2>
+      <p>This site may display ads served by Google AdSense to cover its running costs.</p>
+      <ul>
+        <li>Google and its partners may use cookies or device identifiers to serve ads based on your prior visits to this or other websites.</li>
+        <li>You can turn off personalised advertising in <a href="https://adssettings.google.com" rel="noopener nofollow">Google Ads Settings</a>, and read Google's own explanation of how it uses data at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener nofollow">policies.google.com</a>.</li>
+        <li>Where the law requires it (for example in the EEA, the UK and Switzerland), a consent prompt appears before personalised ads are used, and you can decline it.</li>
+        <li>Ads never see your images. There is no mechanism that could pass a file from the converter to an ad.</li>
+      </ul>
+
+      <h2>7. Hosting and server logs</h2>
+      <p>This site is served as static files by a hosting provider (for example GitHub Pages or Cloudflare Pages). Like every web host, the provider may keep standard access logs — IP address, user agent, requested URL, timestamp — for security and abuse prevention. We do not combine those logs with anything, and there is nothing to combine them with, because the site stores no user data.</p>
+
+      <h2>8. Links to other sites</h2>
+      <p>Some pages link to external sites such as the Chrome Web Store or Google's policies. Once you leave this site, the privacy policy of the destination applies.</p>
+
+      <h2>9. Children</h2>
+      <p>The site is a general-purpose utility, not directed at children under 13. It collects no personal information from anyone, so it collects none from children either.</p>
+
+      <h2>10. Your rights</h2>
+      <p>Privacy laws such as the GDPR and the CCPA give you the right to access, correct or delete personal data held about you, and to object to certain processing. Because this site does not create accounts or store personal data, in practice there is no profile to hand over or delete. If you believe some data about you exists anyway — for example in an email you sent us — write to <a href="mailto:pook11196@gmail.com">pook11196@gmail.com</a> and we will look into it and respond within 30 days.</p>
+
+      <h2>11. Changes to this policy</h2>
+      <p>If the site starts doing something different — adding analytics, offering accounts, changing payment providers — this page will be updated first and the date at the top will change. The current version always applies, and the history of the site is public in its repository.</p>
+
+      <p class="small muted">This policy is written to be read, not to hide behind. If any sentence here contradicts what you observe the site doing, that is a bug worth reporting to <a href="mailto:pook11196@gmail.com">pook11196@gmail.com</a> — and it will be fixed.</p>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">SIA</span>
+          <span class="brand-text">Save Image As<small>Local image converter</small></span>
+        </a>
+        <p>Free image conversion that never uploads your files.</p>
+      </div>
+      <div>
+        <h3>Popular</h3>
+        <ul>
+          <li><a href="webp-to-png.html">WebP to PNG</a></li>
+          <li><a href="webp-to-jpg.html">WebP to JPG</a></li>
+          <li><a href="reddit-webp-to-png.html">Reddit WebP → PNG</a></li>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="png-to-webp.html">PNG to WebP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>More tools</h3>
+        <ul>
+          <li><a href="avif-to-png.html">AVIF to PNG</a></li>
+          <li><a href="svg-to-png.html">SVG to PNG</a></li>
+          <li><a href="batch-image-converter.html">Batch Converter</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="ico-to-png.html">ICO to PNG</a></li>
+          <li><a href="jpg-to-avif.html">JPG to AVIF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">All 20 converters</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">© <span data-year>2026</span> Save Image As. Images are processed on your device — this site has no upload endpoint.
+    Chrome and the Chrome Web Store are trademarks of Google LLC. AVIF encoding uses libavif compiled to WebAssembly (Apache-2.0);
+    see <a href="about.html">About</a> for details.</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

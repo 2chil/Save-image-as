@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WebP to AVIF Converter — Free, In-Browser AV1 Encoder</title>
+<meta name="description" content="Convert WebP to AVIF in your browser with a real AV1 encoder. No upload, no account, batch conversion and ZIP download." />
+<link rel="canonical" href="https://2chil.github.io/Save-image-as/webp-to-avif.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#080b11" />
+<meta property="og:site_name" content="Save Image As" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="WebP to AVIF Converter — Free, In-Browser AV1 Encoder" />
+<meta property="og:description" content="Convert WebP to AVIF in your browser with a real AV1 encoder. No upload, no account, batch conversion and ZIP download." />
+<meta property="og:url" content="https://2chil.github.io/Save-image-as/webp-to-avif.html" />
+<meta property="og:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="WebP to AVIF Converter — Free, In-Browser AV1 Encoder" />
+<meta name="twitter:description" content="Convert WebP to AVIF in your browser with a real AV1 encoder. No upload, no account, batch conversion and ZIP download." />
+<meta name="twitter:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/style.css" />
+<!-- AdSense: after approval, add the loader once per page:
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "WebP to AVIF Converter",
+   "url": "https://2chil.github.io/Save-image-as/webp-to-avif.html",
+   "description": "Convert WebP to AVIF in your browser with a real AV1 encoder. No upload, no account, batch conversion and ZIP download.",
+   "applicationCategory": "MultimediaApplication",
+   "applicationSubCategory": "Image converter",
+   "operatingSystem": "Any device with a web browser",
+   "browserRequirements": "Requires JavaScript. Chrome, Edge, Firefox or Safari.",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Converts images locally in the browser",
+    "No upload, no account, no watermark",
+    "Batch conversion with ZIP download",
+    "Optional maximum-width resize"
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "name": "Save Image As",
+    "url": "https://2chil.github.io/Save-image-as/"
+   }
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to convert WebP to AVIF",
+   "description": "Convert WebP to AVIF in your browser with a real AV1 encoder. No upload, no account, batch conversion and ZIP download.",
+   "totalTime": "PT1M",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Add WebP files",
+     "text": "Drag them in or paste from the clipboard. Your browser decodes WebP natively, so any WebP works, animated ones included (first frame)."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Set the AVIF quality",
+     "text": "60% is the usual default for photographs; 45–55% gives smaller files, 75–85% is for images with fine detail or text. AVIF's quality scale is not the same as JPEG's."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Let the encoder run",
+     "text": "The first run downloads the AVIF encoder (about 3.4 MB, cached by the browser). Large photos can take 5–30 seconds each."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Download",
+     "text": "Individually or as one ZIP. Check the saving shown next to each file — occasionally AVIF comes out larger than an already well-compressed WebP."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does the first conversion take longer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because the AVIF encoder is a WebAssembly build of libavif that has to be downloaded once (roughly 3.4 MB). After that the browser caches it and only the encoding time remains."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do all browsers support AVIF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For display: Chrome 85+, Edge, Firefox 93+, Safari 16.4+ and iOS 16+. That covers about 96% of users. Keep a WebP or JPG fallback for the rest if the image is critical."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my image uploaded to an AVIF server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The encoder runs in a Web Worker inside your tab. The only network request is the encoder file itself, which is served by this site and contains no information about your images."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is the AVIF sometimes bigger?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the source WebP was already compressed hard, re-encoding at 60% can produce a larger file. Lower the quality slider or keep the WebP — the queue tells you which way it went for each image."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I convert a batch of WebP files to AVIF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, up to 100 files. They are encoded one after another so the browser's memory stays under control, and you can download the results as a ZIP."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://2chil.github.io/Save-image-as/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "WebP to AVIF",
+     "item": "https://2chil.github.io/Save-image-as/webp-to-avif.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#converter">Skip to the main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Save Image As — home">
+      <span class="brand-mark" aria-hidden="true">SIA</span>
+      <span class="brand-text">Save Image As<small>Local image converter</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">All tools</a>
+        <a href="webp-to-png.html">WebP to PNG</a>
+        <a href="avif-to-png.html">AVIF to PNG</a>
+        <a href="png-to-webp.html">PNG to WebP</a>
+        <a href="image-resizer.html">Resizer</a>
+        <a href="image-compressor.html">Compressor</a>
+        <a href="batch-image-converter.html">Batch</a>
+        <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<div class="ext-bar">
+  <div class="wrap">
+    <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu.</p>
+    <a class="ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+  </div>
+</div>
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">WebP to AVIF</span>
+      </nav>
+    <section class="hero">
+      <h1>WebP to AVIF Converter</h1>
+      <p class="lede">Squeeze an already-small WebP even further with AVIF. The encoder runs locally in WebAssembly — no image ever leaves your computer.</p>
+      <ul class="badges">
+        <li>No upload — runs in your browser</li>
+        <li>Free, no account</li>
+        <li>Batch + ZIP</li>
+        <li class="is-neutral">Works offline</li>
+      </ul>
+      <div class="ad-slot" data-ad-slot="top">
+        <!-- AdSense — top slot. After approval replace this comment with the ad unit code:
+             <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                  data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+             and load the AdSense script once in <head>. -->
+      </div>
+      <div class="converter" id="converter" data-default-format="avif" data-default-quality="60" data-default-width="0">
+      <div class="dropzone" data-dropzone role="button" tabindex="0" aria-label="Choose images or drop them here">
+        <span class="dz-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span>
+        <span class="dz-title">Drop WebP files here, or click to browse</span>
+        <span class="dz-sub">Drop WebP files — AVIF encoding runs in your browser</span>
+        <span class="dz-hint">Up to 100 files · paste with Ctrl/⌘+V · optional ZIP download</span>
+        <input class="visually-hidden" type="file" accept="image/*,.svg,.ico,.bmp,.avif,.webp" multiple data-file-input />
+      </div>
+      <div class="controls">
+        <div class="ctrl ctrl--format">
+          <div class="ctrl-label"><span>Output format</span><b data-count>0 files</b></div>
+          <div class="segmented" role="group" aria-label="Output format">
+            <button type="button" data-format="png" aria-pressed="false">PNG</button>
+            <button type="button" data-format="jpg" aria-pressed="false">JPG</button>
+            <button type="button" data-format="webp" aria-pressed="false">WebP</button>
+            <button type="button" data-format="avif" aria-pressed="true">AVIF</button>
+          </div>
+        </div>
+        <div class="ctrl" data-quality-ctrl>
+          <label class="ctrl-label" for="quality-avif">Quality <b data-quality-value>60%</b></label>
+          <input id="quality-avif" type="range" min="10" max="100" step="1" value="60" data-quality />
+          <p class="ctrl-note">JPG, WebP and AVIF only — PNG is lossless.</p>
+        </div>
+        <div class="ctrl">
+          <label class="ctrl-label" for="maxwidth-avif">Max width <b data-width-value>Original</b></label>
+          <input id="maxwidth-avif" type="range" min="0" max="4096" step="32" value="0" data-width />
+          <p class="ctrl-note">Proportional. Photos are never enlarged; SVG and ICO render at the width you set.</p>
+        </div>
+      </div>
+      <div class="notice" data-notice role="status"></div>
+      <div class="toolbar">
+        <p class="summary" data-summary>No files yet — drop an image above to start.</p>
+        <div class="toolbar-actions">
+          <button class="btn btn--primary" type="button" data-download-all disabled>Download all (.zip)</button>
+          <button class="btn btn--ghost" type="button" data-clear disabled>Clear</button>
+        </div>
+      </div>
+      <ul class="queue" data-queue></ul>
+      <p class="status" data-status role="status" aria-live="polite"></p>
+      <noscript><p class="notice is-on">This converter runs entirely in your browser, so it needs JavaScript. Nothing is uploaded — enabling JavaScript is the only requirement.</p></noscript>
+    </div>
+    </section>
+
+    <div class="answer">
+      <h2>Quick answer</h2>
+      <p>WebP files are decoded by the browser and re-encoded as AVIF with a bundled libavif (AV1) encoder at 60% quality by default, which typically cuts another 20–40% off the file size.</p><p>Browsers cannot create AVIF from a canvas — asking for it silently returns a PNG — so this page ships its own encoder. The first AVIF conversion downloads about 3.4 MB of WebAssembly once, then every image is encoded on your device.</p>
+    </div>
+
+    <div class="prose">
+      <p>AVIF is the newest of the mainstream image formats and the most efficient: a well-tuned AVIF is usually 20–40% smaller than WebP, and 50–70% smaller than JPEG, at the same visual quality. If you are serving images on a site and already converted to WebP years ago, AVIF is the next step.</p>
+      <p>Encoding is slower than the other formats because AV1 was designed for video and compresses harder. A 2-megapixel image takes a few seconds; a 12-megapixel photo can take twenty or more on a laptop. The queue shows progress per file, and nothing is sent anywhere while it works.</p>
+
+      <h2>How to convert WebP to AVIF</h2>
+      <ol class="steps">
+      <li><b>Add WebP files</b><span>Drag them in or paste from the clipboard. Your browser decodes WebP natively, so any WebP works, animated ones included (first frame).</span></li>
+      <li><b>Set the AVIF quality</b><span>60% is the usual default for photographs; 45–55% gives smaller files, 75–85% is for images with fine detail or text. AVIF's quality scale is not the same as JPEG's.</span></li>
+      <li><b>Let the encoder run</b><span>The first run downloads the AVIF encoder (about 3.4 MB, cached by the browser). Large photos can take 5–30 seconds each.</span></li>
+      <li><b>Download</b><span>Individually or as one ZIP. Check the saving shown next to each file — occasionally AVIF comes out larger than an already well-compressed WebP.</span></li>
+    </ol>
+
+      <h2>WebP vs AVIF</h2>
+      <div class="table-wrap">
+      <table>
+        <caption>Both are modern; AVIF compresses harder at a higher CPU cost.</caption>
+        <thead><tr><th scope="col"></th><th scope="col">WebP</th><th scope="col">AVIF</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Codec</th><td>VP8-based</td><td>AV1</td></tr>
+        <tr><th scope="row">Typical size</th><td>25–35% below JPG</td><td>20–40% below WebP</td></tr>
+        <tr><th scope="row">Transparency</th><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">Encode speed</th><td>Fast</td><td>Slow (seconds, not milliseconds)</td></tr>
+        <tr><th scope="row">Browser display support</th><td>All current browsers</td><td>Chrome 85+, Firefox 93+, Safari 16.4+</td></tr>
+        <tr><th scope="row">Best for</th><td>Everyday web images</td><td>Largest images, bandwidth-sensitive pages</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+      <h2>Is a second format change worth it?</h2>
+      <p>Only if the files are actually served to browsers. AVIF saves the most on large photos and photographic hero images; on small icons and flat graphics the gain is often under 10% and the encode time is wasted. And because this conversion starts from an already-lossy WebP, it cannot recover detail — convert from the original PNG or JPG when you can, using the PNG to AVIF or JPG to AVIF pages instead.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+      <details>
+        <summary>Why does the first conversion take longer?</summary>
+        <div class="faq-a"><p>Because the AVIF encoder is a WebAssembly build of libavif that has to be downloaded once (roughly 3.4 MB). After that the browser caches it and only the encoding time remains.</p></div>
+      </details>
+      <details>
+        <summary>Do all browsers support AVIF?</summary>
+        <div class="faq-a"><p>For display: Chrome 85+, Edge, Firefox 93+, Safari 16.4+ and iOS 16+. That covers about 96% of users. Keep a WebP or JPG fallback for the rest if the image is critical.</p></div>
+      </details>
+      <details>
+        <summary>Is my image uploaded to an AVIF server?</summary>
+        <div class="faq-a"><p>No. The encoder runs in a Web Worker inside your tab. The only network request is the encoder file itself, which is served by this site and contains no information about your images.</p></div>
+      </details>
+      <details>
+        <summary>Why is the AVIF sometimes bigger?</summary>
+        <div class="faq-a"><p>If the source WebP was already compressed hard, re-encoding at 60% can produce a larger file. Lower the quality slider or keep the WebP — the queue tells you which way it went for each image.</p></div>
+      </details>
+      <details>
+        <summary>Can I convert a batch of WebP files to AVIF?</summary>
+        <div class="faq-a"><p>Yes, up to 100 files. They are encoded one after another so the browser's memory stays under control, and you can download the results as a ZIP.</p></div>
+      </details>
+      </div>
+    </div>
+
+    <div class="ad-slot" data-ad-slot="after-tools">
+      <!-- AdSense — after-the-tools slot (shown once a download button has been used). Replace with your ad unit. -->
+    </div>
+
+    <section>
+      <div class="section-head">
+        <h2>Related converters</h2>
+        <a href="index.html">All 20 tools →</a>
+      </div>
+      <ul class="card-grid">
+        <li><a class="tool-card" href="png-to-avif.html">
+          <span class="pair" aria-hidden="true">P→A</span>
+          <span><span class="tc-title">PNG to AVIF</span><span class="tc-sub">The biggest size win available.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="jpg-to-avif.html">
+          <span class="pair" aria-hidden="true">J→A</span>
+          <span><span class="tc-title">JPG to AVIF</span><span class="tc-sub">30–50% smaller than JPEG.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="avif-to-webp.html">
+          <span class="pair" aria-hidden="true">A→W</span>
+          <span><span class="tc-title">AVIF to WebP</span><span class="tc-sub">Modern compression with wider support.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="avif-to-png.html">
+          <span class="pair" aria-hidden="true">A→P</span>
+          <span><span class="tc-title">AVIF to PNG</span><span class="tc-sub">Open AVIF files in any editor.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="webp-to-png.html">
+          <span class="pair" aria-hidden="true">W→P</span>
+          <span><span class="tc-title">WebP to PNG</span><span class="tc-sub">Standard PNG from any WebP, transparency kept.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="image-compressor.html">
+          <span class="pair" aria-hidden="true">⇩</span>
+          <span><span class="tc-title">Image Compressor</span><span class="tc-sub">Live size readout while you tune quality.</span></span>
+        </a></li>
+      </ul>
+    </section>
+
+    <section class="ext-block">
+      <div class="ext-copy">
+        <h2>Save images without opening a tab</h2>
+        <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu. Same local conversion, one click, works on Reddit, Discord, Pinterest and anywhere else that serves WebP.</p>
+      </div>
+      <a class="btn btn--primary ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">SIA</span>
+          <span class="brand-text">Save Image As<small>Local image converter</small></span>
+        </a>
+        <p>Free image conversion that never uploads your files.</p>
+      </div>
+      <div>
+        <h3>Popular</h3>
+        <ul>
+          <li><a href="webp-to-png.html">WebP to PNG</a></li>
+          <li><a href="webp-to-jpg.html">WebP to JPG</a></li>
+          <li><a href="reddit-webp-to-png.html">Reddit WebP → PNG</a></li>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="png-to-webp.html">PNG to WebP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>More tools</h3>
+        <ul>
+          <li><a href="avif-to-png.html">AVIF to PNG</a></li>
+          <li><a href="svg-to-png.html">SVG to PNG</a></li>
+          <li><a href="batch-image-converter.html">Batch Converter</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="ico-to-png.html">ICO to PNG</a></li>
+          <li><a href="jpg-to-avif.html">JPG to AVIF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">All 20 converters</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">© <span data-year>2026</span> Save Image As. Images are processed on your device — this site has no upload endpoint.
+    Chrome and the Chrome Web Store are trademarks of Google LLC. AVIF encoding uses libavif compiled to WebAssembly (Apache-2.0);
+    see <a href="about.html">About</a> for details.</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

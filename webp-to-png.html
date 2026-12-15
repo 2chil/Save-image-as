@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WebP to PNG Converter — Free, No Upload, Batch + ZIP</title>
+<meta name="description" content="Convert WebP to PNG in your browser. No upload, no sign-up, no watermark: transparency is kept, batches go to a single ZIP file." />
+<link rel="canonical" href="https://2chil.github.io/Save-image-as/webp-to-png.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#080b11" />
+<meta property="og:site_name" content="Save Image As" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="WebP to PNG Converter — Free, No Upload, Batch + ZIP" />
+<meta property="og:description" content="Convert WebP to PNG in your browser. No upload, no sign-up, no watermark: transparency is kept, batches go to a single ZIP file." />
+<meta property="og:url" content="https://2chil.github.io/Save-image-as/webp-to-png.html" />
+<meta property="og:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="WebP to PNG Converter — Free, No Upload, Batch + ZIP" />
+<meta name="twitter:description" content="Convert WebP to PNG in your browser. No upload, no sign-up, no watermark: transparency is kept, batches go to a single ZIP file." />
+<meta name="twitter:image" content="https://2chil.github.io/Save-image-as/assets/og-image.png" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/style.css" />
+<!-- AdSense: after approval, add the loader once per page:
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "WebP to PNG Converter",
+   "url": "https://2chil.github.io/Save-image-as/webp-to-png.html",
+   "description": "Convert WebP to PNG in your browser. No upload, no sign-up, no watermark: transparency is kept, batches go to a single ZIP file.",
+   "applicationCategory": "MultimediaApplication",
+   "applicationSubCategory": "Image converter",
+   "operatingSystem": "Any device with a web browser",
+   "browserRequirements": "Requires JavaScript. Chrome, Edge, Firefox or Safari.",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Converts images locally in the browser",
+    "No upload, no account, no watermark",
+    "Batch conversion with ZIP download",
+    "Optional maximum-width resize"
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "name": "Save Image As",
+    "url": "https://2chil.github.io/Save-image-as/"
+   }
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to convert WebP to PNG",
+   "description": "Convert WebP to PNG in your browser. No upload, no sign-up, no watermark: transparency is kept, batches go to a single ZIP file.",
+   "totalTime": "PT1M",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Add your WebP files",
+     "text": "Drag them onto the box above, click it to browse, or copy an image and press Ctrl+V (⌘+V on a Mac). Up to 100 files at a time."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Leave the output on PNG",
+     "text": "PNG is already selected on this page. The quality slider is disabled because PNG is lossless — there is nothing to adjust."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Set a maximum width if you need one",
+     "text": "Optional. Drag the slider to cap the width, for example 1920 px for a wallpaper or 800 px for a blog post. The image is scaled proportionally and never upscaled."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Download",
+     "text": "Use the button next to a single file, or Download all (.zip) to get every converted PNG in one archive."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is this WebP to PNG converter really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Conversion, batch processing and the ZIP download are free and unlimited, with no account, watermark or daily cap. The site is paid for by ads, and the optional Chrome extension is a separate convenience, not a requirement."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are my images uploaded to a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your browser decodes the file, draws it on a canvas and writes a new PNG in memory. There is no upload endpoint on this site, so the picture never leaves your device — you can confirm it by watching the network tab while you convert."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why did the file get so much bigger?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PNG stores pixels losslessly and WebP uses a much more aggressive encoder, so the same picture takes more bytes as PNG. That is expected: you are trading file size for compatibility and lossless storage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the transparency survive the conversion?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. WebP alpha is converted to PNG's 8-bit alpha channel unchanged, including semi-transparent edges and soft shadows. Nothing is flattened onto white."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I convert an animated WebP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only the first frame is converted, because PNG is a still-image format. If you need the animation, keep the WebP or convert it to an animated GIF with a dedicated tool."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://2chil.github.io/Save-image-as/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "WebP to PNG",
+     "item": "https://2chil.github.io/Save-image-as/webp-to-png.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#converter">Skip to the main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Save Image As — home">
+      <span class="brand-mark" aria-hidden="true">SIA</span>
+      <span class="brand-text">Save Image As<small>Local image converter</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">All tools</a>
+        <a href="webp-to-png.html" class="is-active" aria-current="page">WebP to PNG</a>
+        <a href="avif-to-png.html">AVIF to PNG</a>
+        <a href="png-to-webp.html">PNG to WebP</a>
+        <a href="image-resizer.html">Resizer</a>
+        <a href="image-compressor.html">Compressor</a>
+        <a href="batch-image-converter.html">Batch</a>
+        <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<div class="ext-bar">
+  <div class="wrap">
+    <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu.</p>
+    <a class="ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+  </div>
+</div>
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">WebP to PNG</span>
+      </nav>
+    <section class="hero">
+      <h1>WebP to PNG Converter</h1>
+      <p class="lede">Turn WebP files into standard PNGs that open in every app — Word, PowerPoint, Photoshop, older Android galleries and print shops. The conversion runs on your device, so the images never leave it.</p>
+      <ul class="badges">
+        <li>No upload — runs in your browser</li>
+        <li>Free, no account</li>
+        <li>Batch + ZIP</li>
+        <li class="is-neutral">Works offline</li>
+      </ul>
+      <div class="ad-slot" data-ad-slot="top">
+        <!-- AdSense — top slot. After approval replace this comment with the ad unit code:
+             <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                  data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+             and load the AdSense script once in <head>. -->
+      </div>
+      <div class="converter" id="converter" data-default-format="png" data-default-quality="100" data-default-width="0">
+      <div class="dropzone" data-dropzone role="button" tabindex="0" aria-label="Choose images or drop them here">
+        <span class="dz-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span>
+        <span class="dz-title">Drop WebP files here, or click to browse</span>
+        <span class="dz-sub">Any other image works too — WebP simply gets the PNG default here.</span>
+        <span class="dz-hint">Up to 100 files · paste with Ctrl/⌘+V · optional ZIP download</span>
+        <input class="visually-hidden" type="file" accept="image/*,.svg,.ico,.bmp,.avif,.webp" multiple data-file-input />
+      </div>
+      <div class="controls">
+        <div class="ctrl ctrl--format">
+          <div class="ctrl-label"><span>Output format</span><b data-count>0 files</b></div>
+          <div class="segmented" role="group" aria-label="Output format">
+            <button type="button" data-format="png" aria-pressed="true">PNG</button>
+            <button type="button" data-format="jpg" aria-pressed="false">JPG</button>
+            <button type="button" data-format="webp" aria-pressed="false">WebP</button>
+            <button type="button" data-format="avif" aria-pressed="false">AVIF</button>
+          </div>
+        </div>
+        <div class="ctrl" data-quality-ctrl>
+          <label class="ctrl-label" for="quality-png">Quality <b data-quality-value>lossless</b></label>
+          <input id="quality-png" type="range" min="10" max="100" step="1" value="100" data-quality disabled />
+          <p class="ctrl-note">JPG, WebP and AVIF only — PNG is lossless.</p>
+        </div>
+        <div class="ctrl">
+          <label class="ctrl-label" for="maxwidth-png">Max width <b data-width-value>Original</b></label>
+          <input id="maxwidth-png" type="range" min="0" max="4096" step="32" value="0" data-width />
+          <p class="ctrl-note">Proportional. Photos are never enlarged; SVG and ICO render at the width you set.</p>
+        </div>
+      </div>
+      <div class="notice" data-notice role="status"></div>
+      <div class="toolbar">
+        <p class="summary" data-summary>No files yet — drop an image above to start.</p>
+        <div class="toolbar-actions">
+          <button class="btn btn--primary" type="button" data-download-all disabled>Download all (.zip)</button>
+          <button class="btn btn--ghost" type="button" data-clear disabled>Clear</button>
+        </div>
+      </div>
+      <ul class="queue" data-queue></ul>
+      <p class="status" data-status role="status" aria-live="polite"></p>
+      <noscript><p class="notice is-on">This converter runs entirely in your browser, so it needs JavaScript. Nothing is uploaded — enabling JavaScript is the only requirement.</p></noscript>
+    </div>
+    </section>
+
+    <div class="answer">
+      <h2>Quick answer</h2>
+      <p>Drop a WebP file above and it is decoded by your browser, redrawn on a canvas and re-saved as PNG — locally, with no server involved. Transparency, image size and detail are kept; the only cost is that PNG files are usually two to five times larger than the WebP you started with.</p><p>There is no file limit, no watermark and no sign-up. Add several files and use <strong>Download all (.zip)</strong> to get them in one archive.</p>
+    </div>
+
+    <div class="prose">
+      <p>WebP is a modern image format that Google introduced in 2010. Chrome, Edge, Firefox, Safari and almost every large website use it because a WebP file is typically 25–35% smaller than the same picture saved as PNG or JPG. The catch is on the other side of the exchange: plenty of desktop software still refuses to open it. Microsoft Office before 2019 shows a blank box, older Photoshop versions need a plugin, and many print shops, school portals and internal tools only accept PNG or JPG.</p>
+      <p>PNG is the safe answer. It is lossless, it keeps transparency, and it has been readable by every operating system, browser and editor for nearly thirty years. Converting WebP to PNG does not bring back detail that the WebP encoder already threw away — nothing can — but it does make the picture usable everywhere.</p>
+
+      <h2>How to convert WebP to PNG</h2>
+      <ol class="steps">
+      <li><b>Add your WebP files</b><span>Drag them onto the box above, click it to browse, or copy an image and press Ctrl+V (⌘+V on a Mac). Up to 100 files at a time.</span></li>
+      <li><b>Leave the output on PNG</b><span>PNG is already selected on this page. The quality slider is disabled because PNG is lossless — there is nothing to adjust.</span></li>
+      <li><b>Set a maximum width if you need one</b><span>Optional. Drag the slider to cap the width, for example 1920 px for a wallpaper or 800 px for a blog post. The image is scaled proportionally and never upscaled.</span></li>
+      <li><b>Download</b><span>Use the button next to a single file, or Download all (.zip) to get every converted PNG in one archive.</span></li>
+    </ol>
+
+      <h2>PNG vs WebP at a glance</h2>
+      <div class="table-wrap">
+      <table>
+        <caption>Why a converted PNG is bigger than the WebP you started with.</caption>
+        <thead><tr><th scope="col"></th><th scope="col">PNG</th><th scope="col">WebP</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Compression</th><td>Lossless (deflate)</td><td>Lossy or lossless</td></tr>
+        <tr><th scope="row">Typical size</th><td>Largest of the common formats</td><td>25–35% smaller than PNG</td></tr>
+        <tr><th scope="row">Transparency</th><td>Yes, 8-bit alpha</td><td>Yes, 8-bit alpha</td></tr>
+        <tr><th scope="row">Animation</th><td>No (APNG is a separate format)</td><td>Yes, in most browsers</td></tr>
+        <tr><th scope="row">Opens in Word / older Photoshop</th><td>Yes</td><td>Often not</td></tr>
+        <tr><th scope="row">Browser support</th><td>Every browser ever</td><td>All current browsers</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+      <h2>Why won't my WebP file open?</h2>
+      <p>Because the app you are opening it in predates the format or never licensed a decoder. Windows 10 and 11 need the “Webp Image Extensions” add-on from the Microsoft Store before Photos and Explorer can preview WebP; macOS opens WebP in Preview from Big Sur onward; Office only learned to read it in 2019. Converting to PNG sidesteps all of that at once, which is why this is the most-used page on the site.</p><h2>What you lose and what you keep</h2>
+      <p>You keep the exact pixels that are in the file, the alpha channel, and the dimensions. You lose nothing except the smaller file size — a 120 KB WebP often becomes a 400–900 KB PNG. If you need small files rather than universal compatibility, convert to JPG instead (for photos) or keep the WebP. If the WebP is animated, only the first frame is converted: PNG cannot hold a WebP animation.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+      <details>
+        <summary>Is this WebP to PNG converter really free?</summary>
+        <div class="faq-a"><p>Yes. Conversion, batch processing and the ZIP download are free and unlimited, with no account, watermark or daily cap. The site is paid for by ads, and the optional Chrome extension is a separate convenience, not a requirement.</p></div>
+      </details>
+      <details>
+        <summary>Are my images uploaded to a server?</summary>
+        <div class="faq-a"><p>No. Your browser decodes the file, draws it on a canvas and writes a new PNG in memory. There is no upload endpoint on this site, so the picture never leaves your device — you can confirm it by watching the network tab while you convert.</p></div>
+      </details>
+      <details>
+        <summary>Why did the file get so much bigger?</summary>
+        <div class="faq-a"><p>PNG stores pixels losslessly and WebP uses a much more aggressive encoder, so the same picture takes more bytes as PNG. That is expected: you are trading file size for compatibility and lossless storage.</p></div>
+      </details>
+      <details>
+        <summary>Does the transparency survive the conversion?</summary>
+        <div class="faq-a"><p>Yes. WebP alpha is converted to PNG's 8-bit alpha channel unchanged, including semi-transparent edges and soft shadows. Nothing is flattened onto white.</p></div>
+      </details>
+      <details>
+        <summary>Can I convert an animated WebP?</summary>
+        <div class="faq-a"><p>Only the first frame is converted, because PNG is a still-image format. If you need the animation, keep the WebP or convert it to an animated GIF with a dedicated tool.</p></div>
+      </details>
+      </div>
+    </div>
+
+    <div class="ad-slot" data-ad-slot="after-tools">
+      <!-- AdSense — after-the-tools slot (shown once a download button has been used). Replace with your ad unit. -->
+    </div>
+
+    <section>
+      <div class="section-head">
+        <h2>Related converters</h2>
+        <a href="index.html">All 20 tools →</a>
+      </div>
+      <ul class="card-grid">
+        <li><a class="tool-card" href="webp-to-jpg.html">
+          <span class="pair" aria-hidden="true">W→J</span>
+          <span><span class="tc-title">WebP to JPG</span><span class="tc-sub">Small JPG for email, printing and upload forms.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="png-to-webp.html">
+          <span class="pair" aria-hidden="true">P→W</span>
+          <span><span class="tc-title">PNG to WebP</span><span class="tc-sub">25–35% smaller than PNG at the same quality.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="reddit-webp-to-png.html">
+          <span class="pair" aria-hidden="true">R→P</span>
+          <span><span class="tc-title">Reddit WebP → PNG</span><span class="tc-sub">Fix the .webp that Reddit saves.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="image-resizer.html">
+          <span class="pair" aria-hidden="true">⇔</span>
+          <span><span class="tc-title">Image Resizer</span><span class="tc-sub">Cap the width, keep the aspect ratio.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="batch-image-converter.html">
+          <span class="pair" aria-hidden="true">×N</span>
+          <span><span class="tc-title">Batch Converter</span><span class="tc-sub">Up to 100 files, one ZIP, no upload.</span></span>
+        </a></li>
+        <li><a class="tool-card" href="webp-to-avif.html">
+          <span class="pair" aria-hidden="true">W→A</span>
+          <span><span class="tc-title">WebP to AVIF</span><span class="tc-sub">Go one step smaller than WebP.</span></span>
+        </a></li>
+      </ul>
+    </section>
+
+    <section class="ext-block">
+      <div class="ext-copy">
+        <h2>Save images without opening a tab</h2>
+        <p>The free Chrome extension adds <b>Save image as ▸ PNG / JPG / WebP / AVIF</b> to the right-click menu. Same local conversion, one click, works on Reddit, Discord, Pinterest and anywhere else that serves WebP.</p>
+      </div>
+      <a class="btn btn--primary ext-cta" data-ext-cta href="#" rel="noopener"><span data-ext-label>Coming to the Chrome Web Store</span></a>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">SIA</span>
+          <span class="brand-text">Save Image As<small>Local image converter</small></span>
+        </a>
+        <p>Free image conversion that never uploads your files.</p>
+      </div>
+      <div>
+        <h3>Popular</h3>
+        <ul>
+          <li><a href="webp-to-png.html">WebP to PNG</a></li>
+          <li><a href="webp-to-jpg.html">WebP to JPG</a></li>
+          <li><a href="reddit-webp-to-png.html">Reddit WebP → PNG</a></li>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="png-to-webp.html">PNG to WebP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>More tools</h3>
+        <ul>
+          <li><a href="avif-to-png.html">AVIF to PNG</a></li>
+          <li><a href="svg-to-png.html">SVG to PNG</a></li>
+          <li><a href="batch-image-converter.html">Batch Converter</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="ico-to-png.html">ICO to PNG</a></li>
+          <li><a href="jpg-to-avif.html">JPG to AVIF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">All 20 converters</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">© <span data-year>2026</span> Save Image As. Images are processed on your device — this site has no upload endpoint.
+    Chrome and the Chrome Web Store are trademarks of Google LLC. AVIF encoding uses libavif compiled to WebAssembly (Apache-2.0);
+    see <a href="about.html">About</a> for details.</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
