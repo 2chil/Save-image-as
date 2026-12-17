@@ -38,6 +38,19 @@
   var AVIF_TIMEOUT_MS = 120000;
 
   /* ---------------------------------------------------------
+     2b. Analytics (GA4)
+        Sends a lightweight event when gtag is present on the
+        page. If the tag is blocked or missing, this is a no-op,
+        so the converter never depends on analytics.
+     --------------------------------------------------------- */
+  function track(eventName, params) {
+    if (typeof window.gtag !== 'function') return;
+    try {
+      window.gtag('event', eventName, params || {});
+    } catch (err) { /* analytics must never break the converter */ }
+  }
+
+  /* ---------------------------------------------------------
      3. Small helpers
      --------------------------------------------------------- */
   function formatBytes(bytes) {
@@ -646,6 +659,7 @@
         return;
       }
 
+      track('convert_start', { format: state.settings.format, file_count: todo.length });
       state.busy = true;
       for (var i = 0; i < todo.length; i++) {
         if (token !== state.runToken) return;
@@ -672,6 +686,7 @@
       if (token !== state.runToken) return;
       state.busy = false;
       var failed = state.items.filter(function (item) { return item.status === 'error'; }).length;
+      track('convert_complete', { format: state.settings.format, file_count: todo.length, failed_count: failed });
       if (failed) {
         setStatus(failed + ' of ' + state.items.length + ' files could not be converted. See the note next to each file.', true);
       } else {
@@ -773,6 +788,7 @@
         var stamp = new Date().toISOString().slice(0, 10);
         saveBlob(new Blob([zip], { type: 'application/zip' }), 'saveimageas-' + stamp + '.zip');
         setStatus('ZIP ready: ' + entries.length + (entries.length === 1 ? ' file, ' : ' files, ') + formatBytes(zip.length) + '.', false);
+        track('zip_download', { file_count: entries.length, bytes: zip.length });
       } catch (err) {
         setStatus('Could not build the ZIP file: ' + ((err && err.message) || 'unknown error'), true);
       } finally {
@@ -918,6 +934,12 @@
         a.setAttribute('aria-disabled', 'true');
         if (label) label.textContent = 'Coming to the Chrome Web Store';
       }
+      a.addEventListener('click', function () {
+        track('extension_cta_click', {
+          cta_state: a.getAttribute('data-state') || 'unknown',
+          page: document.title
+        });
+      });
     }
   }
 

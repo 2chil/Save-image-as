@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7TZZZEMGG4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7TZZZEMGG4');
+</script>
+
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy — No Uploads, No Accounts | Save Image As</title>
@@ -77,22 +86,22 @@
         <span aria-current="page">Privacy</span>
       </nav>
     <h1>Privacy Policy</h1>
-    <p class="lede">Short version: your images are converted inside your browser and are never uploaded, stored or seen by us. Last updated 2026-12-16.</p>
+    <p class="lede">Short version: your images are converted inside your browser and are never uploaded, stored or seen by us. Last updated 2026-12-17.</p>
     <div class="answer">
       <h2>Summary</h2>
-      <p>Images you convert with this site are processed inside your browser and are never uploaded, stored or transmitted to us. We have no accounts, no analytics on the tool pages, and no way to see what you convert. This policy covers both the website and the <em>Save Image As</em> Chrome extension.</p>
+      <p>Images you convert with this site are processed inside your browser and are never uploaded, stored or transmitted to us. We have no accounts and no way to see what you convert. The only statistics we keep are anonymous page counts from Google Analytics, which never receive a file, a filename or any image data. This policy covers both the website and the <em>Save Image As</em> Chrome extension.</p>
     </div>
 
     <div class="prose">
       <h2>1. Who we are</h2>
-      <p>Save Image As is an independent, ad-supported tool site. For any privacy question or request, write to <a href="mailto:pook11196@gmail.com">pook11196@gmail.com</a>. This policy was last updated on 2026-12-16.</p>
+      <p>Save Image As is an independent, ad-supported tool site. For any privacy question or request, write to <a href="mailto:pook11196@gmail.com">pook11196@gmail.com</a>. This policy was last updated on 2026-12-17.</p>
 
       <h2>2. Images you convert on the website</h2>
       <p>Conversion happens entirely in your browser. When you drop a file on a page, JavaScript reads it locally, decodes it with the browser's own image decoder, draws it on a canvas and encodes the result back into a file in memory. You then download that file yourself.</p>
       <ul>
         <li>There is no upload endpoint on this site. No image, thumbnail, filename or metadata is sent to a server — ours or anyone else's.</li>
         <li>We do not keep copies. When you close or reload the tab, everything is gone, because it only ever existed in the page's memory.</li>
-        <li>Processing leaves no cookies and no entries in your browser's local storage.</li>
+        <li>Processing itself leaves no cookies and no entries in your browser's local storage. (The page's visit statistics, described in section 5, are separate from the conversion.)</li>
         <li>The one file that may be downloaded for a conversion is the AVIF encoder (<code>avif_enc.wasm</code>, about 3.4 MB), served by this site when you first convert to AVIF. It contains no information about your images.</li>
         <li>You can verify all of this: open your browser's developer tools, switch to the Network panel and convert an image. You will not see an upload request.</li>
       </ul>
@@ -118,12 +127,17 @@
       <ul>
         <li>No accounts, names, email addresses or passwords — the site has no sign-up.</li>
         <li>No file contents, filenames or image metadata.</li>
-        <li>No analytics or tracking pixels on the converter pages, and no selling or sharing of personal information for cross-site advertising.</li>
+        <li>No analytics inside the conversion itself: no event sent to us or to Google ever contains an image, a filename, image metadata or anything you drop on a page. We do count page visits and tool usage in aggregate with Google Analytics — see section 5 — and we never sell or share personal information for cross-site advertising.</li>
         <li>No fingerprinting: we do not combine device details into an identifier.</li>
       </ul>
 
-      <h2>5. Cookies</h2>
-      <p>The converter itself sets no cookies. Any cookies you encounter on this site come from the advertising described in the next section, and you can control them through your browser settings or Google's own tools.</p>
+      <h2>5. Cookies and visit statistics</h2>
+      <p>The converter itself sets no cookies. This site uses Google Analytics 4 (measurement ID <code>G-7TZZZEMGG4</code>) to count visits and see which tool pages are used, so we know which converters to improve. Google Analytics sets first-party cookies such as <code>_ga</code> and <code>_ga_7TZZZEMGG4</code> to tell one browser session from another; they contain a random identifier, not your identity, and Google Analytics 4 does not log or store your IP address. We also send non-personal interaction events (for example "a batch conversion ran", with the chosen format and how many files were converted) so we can tell which tools people actually use. No event ever includes an image, a filename, image metadata or page content.</p>
+      <ul>
+        <li>You can block or delete these cookies in your browser settings; the converters keep working exactly the same without them.</li>
+        <li>Google also offers the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener nofollow">Google Analytics opt-out browser add-on</a>.</li>
+        <li>Any other cookies you encounter on this site come from the advertising described in the next section, and you can control them through your browser settings or Google's own tools.</li>
+      </ul>
 
       <h2>6. Advertising</h2>
       <p>This site may display ads served by Google AdSense to cover its running costs.</p>
