@@ -1,14 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7TZZZEMGG4"></script>
+<!-- Google Consent Mode v2 + Google tag (gtag.js) -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    wait_for_update: 500
+  });
+  try {
+    if (localStorage.getItem('sia_consent') === 'granted') {
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+    }
+  } catch (e) {}
   gtag('js', new Date());
   gtag('config', 'G-7TZZZEMGG4');
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7TZZZEMGG4"></script>
 
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -121,7 +133,7 @@
       <ul>
         <li>AVIF encoding: <a href="https://github.com/jamsinclair/jSquash" rel="noopener nofollow">jSquash</a>'s build of <a href="https://github.com/AOMediaCodec/libavif" rel="noopener nofollow">libavif</a> 1.0.1, compiled with Emscripten. Licensed under Apache-2.0; the licence text ships in <code>assets/vendor/avif/LICENSE</code>.</li>
         <li>Everything else — interface, converter logic, ZIP writer — is plain HTML, CSS and JavaScript with no frameworks and no build step.</li>
-        <li>No external fonts, no CDN scripts, no tracking libraries. The whole page is served from one origin.</li>
+        <li>No external fonts, no CDN scripts, no frameworks. The only third-party script is Google's gtag.js for visit statistics, running under Google Consent Mode v2 with analytics storage denied until you accept the cookie banner (see the <a href="privacy.html#cookies">privacy policy</a>).</li>
       </ul>
 
       <h2>Corrections</h2>
@@ -176,5 +188,6 @@
   </div>
 </footer>
 <script src="assets/app.js" defer></script>
+<script src="assets/consent.js" defer></script>
 </body>
 </html>

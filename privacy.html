@@ -1,14 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7TZZZEMGG4"></script>
+<!-- Google Consent Mode v2 + Google tag (gtag.js) -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    wait_for_update: 500
+  });
+  try {
+    if (localStorage.getItem('sia_consent') === 'granted') {
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+    }
+  } catch (e) {}
   gtag('js', new Date());
   gtag('config', 'G-7TZZZEMGG4');
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7TZZZEMGG4"></script>
 
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -42,7 +54,7 @@
    "@type": "WebPage",
    "name": "Privacy Policy",
    "url": "https://2chil.github.io/Save-image-as/privacy.html",
-   "dateModified": "2026-12-16",
+   "dateModified": "2026-12-19",
    "isPartOf": {
     "@type": "WebSite",
     "name": "Save Image As",
@@ -86,15 +98,15 @@
         <span aria-current="page">Privacy</span>
       </nav>
     <h1>Privacy Policy</h1>
-    <p class="lede">Short version: your images are converted inside your browser and are never uploaded, stored or seen by us. Last updated 2026-12-17.</p>
+    <p class="lede">Short version: your images are converted inside your browser and are never uploaded, stored or seen by us. Last updated 2026-12-19.</p>
     <div class="answer">
       <h2>Summary</h2>
-      <p>Images you convert with this site are processed inside your browser and are never uploaded, stored or transmitted to us. We have no accounts and no way to see what you convert. The only statistics we keep are anonymous page counts from Google Analytics, which never receive a file, a filename or any image data. This policy covers both the website and the <em>Save Image As</em> Chrome extension.</p>
+      <p>Images you convert with this site are processed inside your browser and are never uploaded, stored or transmitted to us. We have no accounts and no way to see what you convert. The only statistics we keep are anonymous page counts from Google Analytics — and only if you accept analytics cookies in the cookie banner; they never receive a file, a filename or any image data. This policy covers both the website and the <em>Save Image As</em> Chrome extension.</p>
     </div>
 
     <div class="prose">
       <h2>1. Who we are</h2>
-      <p>Save Image As is an independent, ad-supported tool site. For any privacy question or request, write to <a href="mailto:pook11196@gmail.com">pook11196@gmail.com</a>. This policy was last updated on 2026-12-17.</p>
+      <p>Save Image As is an independent, ad-supported tool site. For any privacy question or request, write to <a href="mailto:pook11196@gmail.com">pook11196@gmail.com</a>. This policy was last updated on 2026-12-19.</p>
 
       <h2>2. Images you convert on the website</h2>
       <p>Conversion happens entirely in your browser. When you drop a file on a page, JavaScript reads it locally, decodes it with the browser's own image decoder, draws it on a canvas and encodes the result back into a file in memory. You then download that file yourself.</p>
@@ -131,10 +143,17 @@
         <li>No fingerprinting: we do not combine device details into an identifier.</li>
       </ul>
 
-      <h2>5. Cookies and visit statistics</h2>
-      <p>The converter itself sets no cookies. This site uses Google Analytics 4 (measurement ID <code>G-7TZZZEMGG4</code>) to count visits and see which tool pages are used, so we know which converters to improve. Google Analytics sets first-party cookies such as <code>_ga</code> and <code>_ga_7TZZZEMGG4</code> to tell one browser session from another; they contain a random identifier, not your identity, and Google Analytics 4 does not log or store your IP address. We also send non-personal interaction events (for example "a batch conversion ran", with the chosen format and how many files were converted) so we can tell which tools people actually use. No event ever includes an image, a filename, image metadata or page content.</p>
+      <h2 id="cookies">5. Cookies, consent and visit statistics</h2>
+      <p>The converter itself sets no cookies. This site uses Google Analytics 4 (measurement ID <code>G-7TZZZEMGG4</code>) to count visits and see which tool pages are used, so we know which converters to improve — but only in line with your choice in the cookie banner. The first time you visit, a small banner at the bottom of the page asks you to <strong>Accept</strong> or <strong>Decline</strong> analytics cookies.</p>
       <ul>
-        <li>You can block or delete these cookies in your browser settings; the converters keep working exactly the same without them.</li>
+        <li><strong>Banner and default setting:</strong> every page runs Google Consent Mode v2 with <code>analytics_storage</code> set to <em>denied</em> (together with <code>ad_storage</code>, <code>ad_user_data</code> and <code>ad_personalization</code>) until you decide. Before you choose, and if you decline, Google Analytics runs without cookies and does not store or read identifiers on your device; the converters work exactly the same.</li>
+        <li><strong>If you accept:</strong> the page calls <code>gtag('consent', 'update', { analytics_storage: 'granted' })</code> and Google Analytics may set first-party cookies such as <code>_ga</code> and <code>_ga_7TZZZEMGG4</code> to tell one browser session from another. They contain a random identifier, not your identity, and Google Analytics 4 does not log or store your IP address.</li>
+        <li><strong>Remembering your choice:</strong> your answer ("granted" or "denied") is saved only in your own browser's <code>localStorage</code> under the key <code>sia_consent</code>, so the banner does not appear again on later visits. It is never sent to us. To change your decision at any time, use the <em>Cookie settings</em> link in the footer of every page — the banner reappears.</li>
+        <li><strong>If you decline:</strong> analytics storage stays denied and no analytics cookie is written to your device; only cookieless, aggregated measurement (if anything) is sent to Google. You can still change your mind later with <em>Cookie settings</em>.</li>
+      </ul>
+      <p>We also send non-personal interaction events (for example "a batch conversion ran", with the chosen format and how many files were converted) so we can tell which tools people actually use. No event ever includes an image, a filename, image metadata or page content.</p>
+      <ul>
+        <li>You can block or delete these cookies in your browser settings (or clear this site's local storage to reset your choice); the converters keep working exactly the same without them.</li>
         <li>Google also offers the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener nofollow">Google Analytics opt-out browser add-on</a>.</li>
         <li>Any other cookies you encounter on this site come from the advertising described in the next section, and you can control them through your browser settings or Google's own tools.</li>
       </ul>
@@ -144,7 +163,7 @@
       <ul>
         <li>Google and its partners may use cookies or device identifiers to serve ads based on your prior visits to this or other websites.</li>
         <li>You can turn off personalised advertising in <a href="https://adssettings.google.com" rel="noopener nofollow">Google Ads Settings</a>, and read Google's own explanation of how it uses data at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener nofollow">policies.google.com</a>.</li>
-        <li>Where the law requires it (for example in the EEA, the UK and Switzerland), a consent prompt appears before personalised ads are used, and you can decline it.</li>
+        <li>Google Consent Mode v2 applies to advertising as well: advertising storage, ad user data and ad personalisation are set to <em>denied</em> by default on every page. If we turn on personalised ads, we will ask for the consent the law requires (for example in the EEA, the UK and Switzerland) before any such ads are used, and you will be able to decline.</li>
         <li>Ads never see your images. There is no mechanism that could pass a file from the converter to an ad.</li>
       </ul>
 
@@ -214,5 +233,6 @@
   </div>
 </footer>
 <script src="assets/app.js" defer></script>
+<script src="assets/consent.js" defer></script>
 </body>
 </html>
