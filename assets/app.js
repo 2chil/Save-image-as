@@ -20,7 +20,7 @@
         'https://chromewebstore.google.com/detail/xxxxxxxxxxxxxxxxxxxxxxxx/abcdefghijklmnop'
         Leave it empty and every CTA stays in "coming soon" mode.
      --------------------------------------------------------- */
-  var EXTENSION_STORE_URL = '';
+  var EXTENSION_STORE_URL = 'https://chromewebstore.google.com/detail/save-image-as-%E2%80%94-image-con/lhndcjpmpnnkinfakagdniilcefkmkec';
 
   /* ---------------------------------------------------------
      2. Format table
