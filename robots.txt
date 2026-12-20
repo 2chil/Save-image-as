@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Ad crawlers need nothing special; the converter has no gated content.
-Sitemap: https://2chil.github.io/Save-image-as/sitemap.xml
+Sitemap: https://saveimageas.runlocaltools.com/sitemap.xml
