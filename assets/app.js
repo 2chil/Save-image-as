@@ -937,9 +937,64 @@
       a.addEventListener('click', function () {
         track('extension_cta_click', {
           cta_state: a.getAttribute('data-state') || 'unknown',
+          placement: a.getAttribute('data-placement') || 'unknown',
           page: document.title
         });
       });
+    }
+  }
+
+  /* ---------------------------------------------------------
+     7b. Pro ($9 one-time) funnel
+        • data-pro-gate links jump to the Free vs Pro comparison
+          and send pro_gate_click.
+        • data-pro-upgrade links open the Gumroad checkout and
+          send pro_upgrade_click (value 9 USD).
+        • pro_block_view fires once when the comparison section
+          scrolls into view (top of the funnel).
+        All of it is a no-op when gtag is missing, and GA4
+        Consent Mode still applies.
+     --------------------------------------------------------- */
+  function initProFunnel() {
+    function placementOf(node) {
+      return node.getAttribute('data-placement') || 'unknown';
+    }
+
+    var gates = document.querySelectorAll('[data-pro-gate]');
+    for (var i = 0; i < gates.length; i++) {
+      gates[i].addEventListener('click', function () {
+        track('pro_gate_click', {
+          placement: placementOf(this),
+          page: document.title
+        });
+      });
+    }
+
+    var upgrades = document.querySelectorAll('[data-pro-upgrade]');
+    for (var j = 0; j < upgrades.length; j++) {
+      upgrades[j].addEventListener('click', function () {
+        track('pro_upgrade_click', {
+          placement: placementOf(this),
+          value: 9,
+          currency: 'USD',
+          page: document.title
+        });
+      });
+    }
+
+    var block = document.getElementById('pro');
+    if (block && typeof IntersectionObserver === 'function') {
+      var seen = false;
+      var observer = new IntersectionObserver(function (entries) {
+        for (var k = 0; k < entries.length; k++) {
+          if (entries[k].isIntersecting && !seen) {
+            seen = true;
+            track('pro_block_view', { page: document.title });
+            observer.disconnect();
+          }
+        }
+      }, { threshold: 0.25 });
+      observer.observe(block);
     }
   }
 
@@ -948,6 +1003,7 @@
      --------------------------------------------------------- */
   function boot() {
     initExtensionCtas();
+    initProFunnel();
     var root = document.getElementById('converter');
     if (root) {
       try {
