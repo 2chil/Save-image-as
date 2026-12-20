@@ -47,7 +47,7 @@ PRO_BLOCK = """    <section class="pro-block" id="pro" aria-labelledby="pro-titl
         </div>
         <div class="pro-actions">
           <a class="btn btn--pro" data-pro-upgrade data-placement="pro_block" href="https://2chil.gumroad.com/l/save-image-as-pro" target="_blank" rel="noopener">Get Pro — $9</a>
-          <a class="btn btn--ghost ext-cta" data-ext-cta data-placement="pro_block" href="#" rel="noopener"><span data-ext-label>Add to Chrome — free</span></a>
+          <a class="btn btn--ghost ext-cta" data-ext-cta data-placement="pro_block" href="https://chromewebstore.google.com/detail/save-image-as-%E2%80%94-image-con/lhndcjpmpnnkinfakagdniilcefkmkec" target="_blank" rel="noopener"><span data-ext-label>Add to Chrome — free</span></a>
         </div>
       </div>
       <div class="table-wrap pro-table-wrap">
