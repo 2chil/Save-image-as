@@ -837,7 +837,7 @@ td code { background: transparent; border: 0; padding: 0; }
 }
 .site-footer .cols {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  grid-template-columns: 1.25fr 0.9fr 0.9fr 0.9fr 1.2fr;
   gap: 28px;
 }
 .site-footer h3 {
