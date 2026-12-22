@@ -96,7 +96,7 @@
   }
 
   function addCookieSettingsLink() {
-    var privacyLink = document.querySelector('.site-footer a[href="privacy.html"]');
+    var privacyLink = document.querySelector('.site-footer a[href="privacy.html"], .site-footer a[href="/privacy.html"]');
     if (!privacyLink || !privacyLink.parentNode) return;
     var item = privacyLink.parentNode;
     var list = item.parentNode;

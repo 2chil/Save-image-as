@@ -854,6 +854,24 @@ td code { background: transparent; border: 0; padding: 0; }
 .site-footer .brand { color: var(--text); margin-bottom: 10px; }
 .site-footer .note { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.78rem; line-height: 1.6; }
 
+/* ---------- 404 ---------- */
+
+.notfound { padding: 54px 0 6px; max-width: 780px; }
+.notfound .code {
+  font-family: var(--mono);
+  font-size: clamp(3rem, 11vw, 4.8rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+  margin: 0 0 14px;
+}
+.notfound h1 { margin-bottom: 10px; }
+.notfound .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 8px; }
+.notfound .actions .btn { max-width: 100%; text-align: center; }
+.notfound .section-head { margin-top: 2em; flex-wrap: wrap; }
+.notfound .section-head h2 { font-size: 1.15rem; }
+
 /* ---------- cookie consent banner ---------- */
 
 .cookie-banner {
@@ -954,6 +972,7 @@ td code { background: transparent; border: 0; padding: 0; }
   .pro-table thead th { white-space: normal; }
   .pro-table caption { padding: 9px 10px 0; }
   .site-footer .cols { grid-template-columns: 1fr; gap: 22px; }
+  .notfound { padding: 32px 0 0; }
   .site-nav { gap: 0; }
   .site-nav a { padding: 6px 8px; font-size: 0.82rem; }
   .cookie-banner { padding: 10px 0; }
