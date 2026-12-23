@@ -342,6 +342,9 @@ code {
   padding: 0;
   margin: 0 0 22px;
 }
+.hero-ext { margin: -6px 0 18px; font-size: 0.88rem; line-height: 1.5; color: var(--muted); }
+.hero-ext b { color: var(--text); }
+.hero-ext a { color: var(--accent); font-weight: 700; white-space: nowrap; }
 .badges li {
   font-size: 0.76rem;
   letter-spacing: 0.01em;
