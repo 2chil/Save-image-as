@@ -86,6 +86,7 @@ batch-image-converter.html     Batch converter (up to 100 files → ZIP)
 image-resizer.html             Image resizer
 image-compressor.html          Image compressor
 reddit-webp-to-png.html        Reddit WebP → PNG
+save-image-as-type-alternative.html  Save Image As Type alternative (pSEO comparison)
 about.html · privacy.html      About page and privacy policy
 assets/
   app.js · avif-worker.js      Converter logic and AVIF Web Worker
